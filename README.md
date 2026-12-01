@@ -77,6 +77,9 @@ The program presents a menu:
 4. Uses `sparse_categorical_crossentropy` loss, `adam` optimizer, 10 epochs, batch size 32, 20% validation split.
 5. After training, classifies the 10 images in `DATASET_PREDICCION/` and prints the predicted class (GATOS or PERROS) with confidence percentage.
 
+<img width="706" height="597" alt="image" src="https://github.com/user-attachments/assets/7d5a03d9-6cc2-4965-bdc8-8ae779e16f3d" />
+
+
 ### How to run
 
 ```bash
