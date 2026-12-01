@@ -60,6 +60,9 @@ The program presents a menu:
   - The program will display the 3 nearest neighbors, the conclusion from neighbors, and the conclusion from averages.
 - **Option 4**: Exit.
 
+<img width="515" height="846" alt="Captura desde 2026-12-01 14-18-43" src="https://github.com/user-attachments/assets/9736c9cf-7c78-4c03-a4b1-4351ca8a9932" />
+
+
 ## Part 2: Image Classification (`pregunta 2.py`)
 
 ### What it does
