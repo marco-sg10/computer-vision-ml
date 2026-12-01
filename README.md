@@ -1,4 +1,4 @@
-# Project 2 - Introduction to Computer Science
+# Project - Computer-Vision-ml
 
 This project consists of two parts: handwritten digit classification using the sklearn `digits` dataset, and image classification of real-world objects (cats and dogs) using a Convolutional Neural Network (CNN).
 
